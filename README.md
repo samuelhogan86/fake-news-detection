@@ -2,7 +2,7 @@
 
 Clone the repo
 
-    git clone https://github.com/samuelhogan86/fake-news-detection\
+    git clone https://github.com/samuelhogan86/fake-news-detection
 
 We're using a venv
 
@@ -19,3 +19,5 @@ Install dependencies:
 Run:
 
     python ./scripts/test.py
+
+Note: This code fetches your data, too. The data files will be placed in ./data/ if not already present.
